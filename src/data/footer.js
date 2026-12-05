@@ -21,7 +21,7 @@ export const FOOTER_DATA = {
                 { label: '部落格', href: '#' },
                 { label: '客戶案例', href: '#' },
                 { label: '網路研討會', href: '#' },
-                { label: '幫助中心', href: '#' },
+                { label: '幫助中心', href: '#qa' },
             ],
         },
         {
